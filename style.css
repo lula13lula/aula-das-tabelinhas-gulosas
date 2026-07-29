@@ -1,0 +1,18 @@
+h1 {
+    border: 2px solid black;
+}
+table{
+    border: 5px solid black;
+    background-color: rgb(212, 63, 162);
+}
+td{ 
+   border: 2px solid black;
+   background-color: rgb(255, 255, 255);
+}
+th{ 
+    border: 2px solid black;
+   background-color: white;
+ }
+ #tortuguita {
+     color: rgb(212, 63, 162);
+ }
